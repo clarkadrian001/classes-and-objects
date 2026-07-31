@@ -70,7 +70,8 @@ public class Main {
     }
 
     public static String getValidTextInput(Scanner sc, String prompt) {
-        String input;
+        String input = "";
+
         while (true) {
             System.out.print(prompt);
             input = sc.nextLine().trim();
@@ -88,9 +89,10 @@ public class Main {
 
     public static int getValidYearInput(Scanner sc, String prompt) {
         String input;
-        int year;
+        int year = 0;
+        boolean isValid = true;
 
-        while (true) {
+        while (isValid) {
             System.out.print(prompt);
             input = sc.nextLine().trim();
 
